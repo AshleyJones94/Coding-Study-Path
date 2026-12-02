@@ -13,14 +13,14 @@
         <section>
 
             <div>
-                <h1>Lesson 1 - HTML Structure</h1>
+                <h1>Lesson 1 - HTML Structure (doctype, head, and body)</h1>
             </div>
 
             <div>
 
                 <p>This is a paragraph.</p>
 
-                <h2>Here I am learning about the basics of HTML structure.</h2>
+                <h3>Here I am learning about the basics of HTML structure.</h3>
                 <p>
                     1. I started with the doc type declaration.
                     <strong>< !DOCTYPE html> </strong>(without the space)
@@ -44,6 +44,120 @@
             </div>
 
         </section>
+
+        <hr>
+
+        <section>
+
+            <div>
+                <h1>Lesson 2 - The Division Element (div, style and id attributes)</h1>
+            </div>
+
+            <div>
+
+                <p>The division element is used as a container for other HTML elements and to define separate sections on a HTML page.</p>
+
+                <p>I created a division using the opening <strong>< div></strong> and <strong>< /div></strong> tags.</p>
+
+            </div>
+
+            <div style="border: 3px solid blue">
+
+                <p>I then created a new div with a coloured border using inline CSS.</p>
+
+            </div>
+
+            <div style="border: 3px solid blue; padding: 30px;">
+
+                <p>I then created a new div with a coloured border and 30px of padding using inline CSS:<br><br><strong>style="border: 3px solid blue; padding: 30px;"</strong></p>
+
+                <p>The style attribute is used to add inline CSS to an HTML element, but can also be added within the head section of the HTML document. This is the difference between inline CSS (inside the div) and internal CSS (in the head).</p>
+
+            </div>
+
+            <div id="id-attribute" style="border: 3px solid blue; padding: 30px;">
+
+                <p>I've now added an ID attribute to the div:<br><br><strong>id="id-attribute"</strong></p>
+
+                <p>The ID attribute is used to uniquely identify an element on the page, and can also be used to target the element with internal (in the head) or external (separate page) CSS.</p>
+
+            </div>
+
+            <div class="class-attribute" style="border: 3px solid blue; padding: 30px;">
+
+                <p>I've now added a class attribute to the div:<br><br><strong>class="class-attribute"</strong></p>
+
+                <p>The class attribute is used to define a common style for multiple elements, and can also be used to target the element with internal (in the head) or external (separate page) CSS.</p>
+
+            </div>
+
+            <div style="border: 3px solid blue; padding: 30px;">
+
+                <p>The next step is to create an external CSS file and link it to the HTML document. This allows for better organization and reusability of styles across multiple pages.<br><br>
+                    <strong>< link rel="stylesheet" type="text/css" href="styles.css" ></strong></p>
+                    <p>- <strong>Relationship</strong> = What it is.</p>
+                    <p>- <strong>Type</strong> = The type of the linked resource.</p>
+                    <p>- <strong>Href</strong> = The location of the linked resource.</p>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1>Lesson 3 - Semantic Elements</h1>
+            </div>
+
+            <div>
+
+                <p>Semantic elements describe what content means rather than just how it looks, improving accessibility, search indexing, and code clarity.</p>
+
+                <h3>Semantic Elements</h3>
+
+                <p>Examples of semantic elements include:</p>
+
+                    <ul>
+                        <li><strong>header</strong> = introductory content or a set of navigational links.</li>
+                        <li><strong>footer</strong> = footer content for the page or section.</li>
+                        <li><strong>nav</strong> = navigation links.</li>
+                        <li><strong>section</strong> = a standalone section of the page.</li>
+                        <li><strong>article</strong> = a self-contained composition in the page.</li>
+                        <li><strong>aside</strong> = references at the side of the page.</li>
+                        <li><strong>main</strong> = the main content of the page.</li>
+                        <li><strong>mark</strong> = highlighted text.</li>
+                        <li><strong>time</strong> = a time or date.</li>
+                        <li><strong>figure</strong> = a self-contained piece of graphical content.</li>
+                        <li><strong>figcaption</strong> = a caption for a figure.</li>
+                        <li><strong>details</strong> = additional details that the user can choose to view or hide.</li>
+                        <li><strong>summary</strong> = a heading for the details element.</li>
+                        <li><strong>time</strong> = a time or date.</li>
+                        <li><strong>button</strong> = a clickable button.</li>
+                    </ul>
+
+                <h3>Non-Semantic Elements</h3>
+
+                <p>Examples of non-semantic elements include:</p>
+
+                    <ul>
+                        <li><strong>div</strong> = a generic container element.</li>
+                        <li><strong>script</strong> = client-side JavaScript code.</li>
+                        <li><strong>img</strong> = an image.</li>
+                        <li><strong>font</strong> = a font face.</li>
+                        <li><strong>center</strong> = centered text.</li>
+                        <li><strong>span</strong> = a generic inline container element.</li>
+                        <li><strong>iframe</strong> = an inline frame.</li>
+                        <li><strong>table</strong> = a table.</li>
+                        <li><strong>br</strong> = a line break.</li>
+                        <li><strong>hr</strong> = a horizontal rule.</li>
+                        <li><strong>b</strong> = bold text.</li>
+                        <li><strong>i</strong> = italic text.</li>
+                        <li><strong>u</strong> = underlined text.</li>
+                    </ul>
+
+            </div>
 
     </body>
 
