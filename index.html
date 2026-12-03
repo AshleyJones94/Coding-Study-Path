@@ -27,7 +27,7 @@
         <section>
 
             <div>
-                <h1>Lesson 1 - HTML Structure (doctype, head, and body)</h1>
+                <h1 id="lesson1">Lesson 1 - HTML Structure (doctype, head, and body)</h1>
             </div>
 
             <div>
@@ -64,7 +64,7 @@
         <section>
 
             <div>
-                <h1>Lesson 2 - The Division Element (div, style and id attributes)</h1>
+                <h1 id="lesson2">Lesson 2 - The Division Element (div, style and id attributes)</h1>
             </div>
 
             <div>
@@ -122,7 +122,7 @@
         <section style="border: 2px solid red; padding: 30px">
 
             <div>
-                <h1>Lesson 3 - Semantic Elements</h1>
+                <h1 id="lesson3">Lesson 3 - Semantic Elements</h1>
             </div>
 
             <div>
@@ -178,7 +178,7 @@
         <section style="border: 2px solid red; padding: 30px">
 
             <div>
-                <h1>Lesson 4 - The Head Element</h1>
+                <h1 id="lesson4">Lesson 4 - The Head Element</h1>
             </div>
 
             <div>
@@ -205,6 +205,37 @@
             </div>
 
         </section>
+
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1 id="lesson5">Lesson 5 - Creating the Header & Footer</h1>
+            </div>
+
+            <div>
+                <p>The header element is used to contain the introductory content or a set of navigational links for the page.</p>
+                <p>I've added a simple header with a navigation menu, which inludes relative links to each lesson.</p>
+                <p>Each link is composed of an anchor tag with an href attribute pointing to the corresponding lesson ID, e.g., <br><strong>&lt;a href="#lesson1"&gt;Lesson 1&lt;/a&gt;</strong></p>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#lesson1">Lesson 1</a></li>
+                    <li><a href="#lesson2">Lesson 2</a></li>
+                    <li><a href="#lesson3">Lesson 3</a></li>
+                    <li><a href="#lesson4">Lesson 4</a></li>
+                    <li><a href="#lesson5">Lesson 5</a></li>
+                </ul>
+            </nav>
+
+            <p>Here I've created a hero section with a heading and subheading, both div's with the class "container" and "chapter-headings" so that I can begin applying external CSS.</p>
+
+            <div class="container">
+                <div class="chapter-headings">
+                    <h2>Elegant Yachting Tours</h2>
+                    <h3>An experience that will sail your dreams into reality!</h3>
+                </div>
+            </div>
 
     </body>
 
