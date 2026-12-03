@@ -12,9 +12,15 @@
         <meta name="description" content="A brief description of the page.">
         <meta name="author" content="Ashley Jones">
 
-        <link rel="stylesheet" href="styles.css"/>
+        <link rel="stylesheet" href="./stylesheet.css"/>
 
-        <style></style>
+        <style>
+            #internal-css {
+                color: blue;
+                text-decoration: underline;
+                font-size: 16px;
+            }
+        </style>
 
     </head>
 
@@ -209,7 +215,7 @@
         <section style="border: 2px solid red; padding: 30px">
 
             <div>
-                <h1 id="lesson5">Lesson 5 - Creating the Header & Footer</h1>
+                <h1 id="lesson5">Lesson 5 - Creating the Header Section</h1>
             </div>
 
             <div>
@@ -236,6 +242,95 @@
                     <h3>An experience that will sail your dreams into reality!</h3>
                 </div>
             </div>
+
+        </section>
+
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1 id="lesson6">Lesson 6 - Creating the Footer Section</h1>
+            </div>
+
+            <div>
+                <p>The footer element is used to contain the following:</p>
+                <ul>
+                    <li>Author information</li>
+                    <li>Copyright information</li>
+                    <li>Contact information</li>
+                    <li>Sitemap (navigation)</li>
+                    <li>Back-to-top links</li>
+                    <li>Related documents</li>
+                </ul>
+            </div>
+
+            <div>
+                <p>1. I added a copyright notice by including a paragraph with the <strong>&lt;& copy;&gt;</strong> (without the space) symbol and the year, e.g., <br><strong>&copy; 2026 Your Name. All rights reserved.</strong></p>
+            </div>
+
+            <div>
+                <p>2. I added contact information by including a paragraph with the relevant details, or a mail to option e.g., <br><a href="mailto:youremail@example.com">Contact Us</a></p>
+            </div>
+
+            <div>
+                <p>3. I added a sitemap by including a list of links to the main pages of the website.</p>
+            </div>
+
+
+        </section>
+
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1 id="lesson7">Lesson 7 - Adding CSS</h1>
+            </div>
+
+            <div>
+                <p>In this lesson, I've added all three forms of CSS:</p>
+                <ul>
+                    <li>Inline CSS - Defined directly in the HTML element</li>
+                    <li>Internal CSS - Defined within the &lt;<strong>style</strong>&gt; tags in the HTML document</li>
+                    <li>External CSS - Defined in a separate &lt;<strong>link</strong>&gt; tag</li>
+                </ul>
+            </div>
+
+            <div style="border: 2px dashed blue; padding: 10px;">
+                <p>1. For Inline CSS, I defined the border style and padding directly in the HTML element using the <strong>style</strong> attribute.</p>
+            </div>
+            <div id="internal-css">
+                <p>2. For Internal CSS, I defined the color, text-decoration (underline), and font size within the &lt;<strong>style</strong>&gt; tags in the HTML document.</p>
+            </div>
+            <div>
+                <p class="green-p">3. For External CSS, I defined the green and bold styles in a separate .css file and linked it using the &lt;<strong>link</strong>&gt; tag.</p>
+            </div>
+            <div>
+                <p>In my opinion, External CSS is the most efficient method for managing styles across a website, because inline CSS can become busy and cluttered, and internal css can become difficult to maintain.</p>
+            </div>
+
+        </section>
+
+        <footer>
+
+            <div>
+                <p><strong>&copy; 2026 Ashley Jones. All rights reserved.</strong></p>
+            </div>
+
+            <div>
+                <h3>Contact Information</h3>
+                <a href="mailto: ashley.rj@icloud.com">Contact Me</a>
+            </div>
+
+            <div>
+                <ul>
+                    <li><a href="#lesson1">Lesson 1</a></li>
+                    <li><a href="#lesson2">Lesson 2</a></li>
+                    <li><a href="#lesson3">Lesson 3</a></li>
+                    <li><a href="#lesson4">Lesson 4</a></li>
+                    <li><a href="#lesson5">Lesson 5</a></li>
+                    <li><a href="#lesson6">Lesson 6</a></li>
+                </ul>
+            </div>
+
+        </footer>
 
     </body>
 
