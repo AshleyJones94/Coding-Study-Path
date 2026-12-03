@@ -308,6 +308,38 @@
 
         </section>
 
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1 id="lesson8">Lesson 8 - Hyperlinks</h1>
+            </div>
+
+            <div>
+                <p>1. I've added a hyperlink to the page using the anchor tag &lt;<strong>a</strong>&gt; and the href attribute as shown below.</p>
+                <p>The href attribute specifies the URL of the page the link goes to, and can be an absolute or relative URL:</p>
+                <ul>
+                    <li><strong>Absolute links</strong> are full URLs that include the protocol (e.g., https://www.example.com)</li>
+                    <li><strong>Relative links</strong> are URLs that are relative to the current page (e.g., /page.html)</li>
+                    <li><strong>Directory links</strong> are relative paths that point to files within the same directory or subdirectories (e.g., ./page.html), we just add a full stop in front of the forward slash, this way the file will be referenced relative to the current directory (current folder), not the main directory (main branch of folders).</li>
+                </ul>
+                <ul>
+                    <li><a href="https://www.example.com">Example Link</a></li>
+                    <li><a href="./index.html">Home</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p>2. In the list below, I've added a target attribute to each hyperlink and explained the purpose of each:</p>
+                <ul>
+                    <li><a href="./index.html" target="_blank">Home (opens in new tab)</a> = Opens the link in a new tab or window</li>
+                    <li><a href="./index.html" target="_self">Home (opens in same tab)</a> = Opens the link in the same tab or window</li>
+                    <li><a href="./index.html" target="_parent">Home (opens in parent frame)</a> = Opens the link in the parent frame</li>
+                    <li><a href="./index.html" target="_top">Home (opens in top frame)</a> = Opens the link in the topmost frame</li>
+                </ul>
+            </div>
+
+        </section>
+
         <footer>
 
             <div>
