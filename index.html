@@ -576,10 +576,45 @@
 
             <div>
                 <h1 id="lesson13">Lesson 13 - Form Element</h1>
+                <p>Here is a contact form.</p>
             </div>
 
             <div>
-                <p></p>
+                <h3>Send me a message</h3>
+
+                <form action="form-handler.php" style="border: 2px solid blue; border-radius: 10px; padding: 20px 10px;">
+
+                    <div style="display: flex;">
+                        <label for="firstname" style="margin-right: 10px;">First name</label>
+                        <input type="text" id="firstname" name="firstname" value="" placeholder="firstname">
+                    </div><br>
+
+                    <div style="display: flex;">
+                        <label for="surname" style="margin-right: 10px;">Surname</label>
+                        <input type="text" id="surname" name="surname" value="" placeholder="surname">
+                    </div><br>
+
+                    <div>
+                        <p>What's your age group?</p>
+                        <label for="age">16-20</label><input type="radio" id="age" name="age" value="16-20"><br>
+                        <label for="age">20-25</label><input type="radio" id="age" name="age" value="16-20"><br>
+                        <label for="age">25-30</label><input type="radio" id="age" name="age" value="16-20"><br>
+                        <label for="age">30-40</label><input type="radio" id="age" name="age" value="16-20"><br>
+                        <label for="age">40-50</label><input type="radio" id="age" name="age" value="16-20">
+                    </div><br>
+
+                    <div>
+                        <p>Are you male or female?</p>
+                        <input type="checkbox" id="male" name="male" value="Male"/>
+                        <label for="male">Male</label><br>
+                        <input type="checkbox" id="female" name="female" value="Female"/>
+                        <label for="female">Female</label>
+                    </div><br>
+
+                    <input type="submit" value="submit" style="background-color: red; border:1px solid red; border-radius: 5px; padding: 10px; color: white; font-weight: bold;">
+
+                </form>
+
             </div>
 
         </section>
