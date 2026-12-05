@@ -623,13 +623,93 @@
 
             <div>
                 <h1 id="lesson14">Lesson 14 - Canvas Element</h1>
+                <p>The canvas element enables me to add animations onto a webpage.</p>
             </div>
 
             <div>
-                <p></p>
+                <h3>1. Filled Rectangle</h3>
+                <p>Here, I've created a canvas with JavaScript that fills in a rectangle.</p>
+                <canvas id="myCanvas" width="770" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <script>
+                    const canvas = document.getElementById("myCanvas");
+                    const ctx = canvas.getContext("2d");
+                    ctx.fillStyle = "green";
+                    ctx.fillRect (10, 10, 400, 200);
+                </script>
+            </div>
+
+            <div>
+                <h3>2. _____</h3>
+                <p>Here, I've created a canvas with JavaScript that fills in a rectangle.</p>
+                <canvas id="myCanvas" width="770" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <script>
+                    const canvas = document.getElementById("myCanvas");
+                    const ctx = canvas.getContext("2d");
+                    ctx.fillStyle = "#4af7af";
+                    ctx.beginPath(); // Start a new path.
+                    ctx.arc(85, 50, 40, 0, Math.PI * 2); // Draw a circle at (85, 50) with radius 40.
+                    ctx.fill(); // Fill the circle with the current fill color.
+                </script>
             </div>
 
         </section>
+
+        <h1>CSS Module</h1>
+
+        <section style="border: 2px solid red; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson 15 - CSS Syntax</h1>
+                <img src="./Files/CSS syntax.png" style="width: 300px;">
+                <p>The CSS syntax comprises of:</p>
+                    <or>
+                        <li><strong>Selector</strong> e.g, h1</li>
+                        <li><strong>Declaration</strong> consisting of the <strong>Property</strong> and <strong>Value</strong> e.g, color: blue;</li>
+                    </or>
+            </div>
+
+        </section>
+
+
+
+        <h3>Structure</h3>
+        <ul>
+            <li>Comments</li>
+            <li>CSS Syntax</li>
+            <li>Selectors</li>
+            <li>Combinators</li>
+            <li>Pseudo-Classes</li>
+            <li>Height, Width, Max-Width</li>
+            <li>Margins</li>
+            <li>Padding</li>
+            <li>Display</li>
+            <li>Layout, Float & Clear</li>
+            <li>Position</li>
+            <li>Lists</li>
+            <li>Links</li>
+            <li>Icons</li>
+        </ul>
+
+
+        <h3>Styling</h3>
+        <ul>
+            <li>Backgrounds</li>
+            <li>Borders</li>
+            <li>Colours</li>
+            <li>Text</li>
+            <li>Fonts</li>
+            <li>Z-Index</li>
+            <li>Overflow</li>
+        </ul>
+
+
+
+
+
+
+
+
+
 
         <footer>
 
