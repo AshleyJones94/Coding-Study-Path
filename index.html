@@ -629,7 +629,7 @@
             <div>
                 <h3>1. Filled Rectangle</h3>
                 <p>Here, I've created a canvas with JavaScript that fills in a rectangle.</p>
-                <canvas id="myCanvas" width="770" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <canvas id="myCanvas" width="530px" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
                     const canvas = document.getElementById("myCanvas");
                     const ctx = canvas.getContext("2d");
@@ -639,16 +639,67 @@
             </div>
 
             <div>
-                <h3>2. _____</h3>
-                <p>Here, I've created a canvas with JavaScript that fills in a rectangle.</p>
-                <canvas id="myCanvas" width="770" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <h3>2. Circle</h3>
+                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <canvas id="circleCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
-                    const canvas = document.getElementById("myCanvas");
-                    const ctx = canvas.getContext("2d");
-                    ctx.fillStyle = "#4af7af";
-                    ctx.beginPath(); // Start a new path.
-                    ctx.arc(85, 50, 40, 0, Math.PI * 2); // Draw a circle at (85, 50) with radius 40.
-                    ctx.fill(); // Fill the circle with the current fill color.
+                    const circleCanvas = document.getElementById("circleCanvas");
+                    const circleCtx = circleCanvas.getContext("2d");
+                    circleCtx.fillStyle = "green";
+                    circleCtx.beginPath(); // Start a new path.
+                    circleCtx.arc(85, 50, 40, 0, Math.PI * 2); // Draw a circle at (85, 50) with radius 40.
+                    circleCtx.fill(); // Fill the circle with the current fill color.
+                </script>
+            </div>
+
+            <div>
+                <h3>3. Linear-Gradient</h3>
+                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <canvas id="lineargradientCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <script>
+                    const lineargradientCanvas = document.getElementById("lineargradientCanvas");
+                    const lineargradientctx = lineargradientCanvas.getContext("2d");
+
+                    // Create Linear Gradient
+                    const gradient = lineargradientctx.createLinearGradient(
+                        0,
+                        0,
+                        lineargradientCanvas.width,
+                        lineargradientCanvas.height
+                    );
+                    gradient.addColorStop(0, "blue"); // Add color stop at the beginning (0%)
+                    gradient.addColorStop(1, "green"); // Add color stop at the end (100%)
+
+                    // Fill rectangle with gradient
+                    lineargradientctx.fillStyle = gradient;
+                    lineargradientctx.fillRect(0, 0, canvas.width, canvas.height);
+                </script>
+            </div>
+
+            <div>
+                <h3>4. Draw Circle where clicked</h3>
+                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <canvas id="circleclickCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+                <script>
+                    const circleclickCanvas = document.getElementById("circleclickCanvas");
+                    const circleclickctx = circleclickCanvas.getContext("2d");
+
+                    circleclickCanvas.addEventListener("click", function(event) {
+
+                        // Get the position of the canvas
+                        const rect = circleclickCanvas.getBoundingClientRect();
+
+                        // Calculate where the user clicked
+                        const x = (event.clientX - rect.left) * (circleclickCanvas.width / rect.width);
+                        const y = (event.clientY - rect.top) * (circleclickCanvas.height / rect.height);
+
+                        // Draw a circle where the user clicked
+                        circleclickctx.beginPath();
+                        circleclickctx.arc(x, y, 10, 0, 2 * Math.PI);
+                        circleclickctx.fillStyle = "orange";
+                        circleclickctx.fill();
+
+                    });
                 </script>
             </div>
 
