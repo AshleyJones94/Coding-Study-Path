@@ -628,7 +628,7 @@
 
             <div>
                 <h3>1. Filled Rectangle</h3>
-                <p>Here, I've created a canvas with JavaScript that fills in a rectangle.</p>
+                <p>Here is a rectangle.</p>
                 <canvas id="myCanvas" width="530px" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
                     const canvas = document.getElementById("myCanvas");
@@ -640,7 +640,7 @@
 
             <div>
                 <h3>2. Circle</h3>
-                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <p>Here is a circle.</p>
                 <canvas id="circleCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
                     const circleCanvas = document.getElementById("circleCanvas");
@@ -654,7 +654,7 @@
 
             <div>
                 <h3>3. Linear-Gradient</h3>
-                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <p>Here is a linear-gradient background.</p>
                 <canvas id="lineargradientCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
                     const lineargradientCanvas = document.getElementById("lineargradientCanvas");
@@ -672,13 +672,13 @@
 
                     // Fill rectangle with gradient
                     lineargradientctx.fillStyle = gradient;
-                    lineargradientctx.fillRect(0, 0, canvas.width, canvas.height);
+                    lineargradientctx.fillRect(0, 0, lineargradientCanvas.width, lineargradientCanvas.height);
                 </script>
             </div>
 
             <div>
                 <h3>4. Draw Circle where clicked</h3>
-                <p>Here, I've created a canvas with JavaScript that draws a circle.</p>
+                <p>On this canvas, you can create spots where you click.</p>
                 <canvas id="circleclickCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
                 <script>
                     const circleclickCanvas = document.getElementById("circleclickCanvas");
@@ -701,6 +701,54 @@
 
                     });
                 </script>
+            </div>
+
+            <div>
+                <h3>5. Continous Drawing</h3>
+                <p>On this canvas, you can draw.</p>
+                <canvas id="drawCanvas" width="530" height="300" style="box-shadow: 0px 0px 5px black; border-radius: 5px;"></canvas>
+
+                <script>
+                    const drawCanvas = document.getElementById("drawCanvas");
+                    const drawctx = drawCanvas.getContext("2d");
+                    let isDrawing = false;
+
+                    drawCanvas.addEventListener("mousedown", function(event) {
+                        isDrawing = true;
+
+                        const rect = drawCanvas.getBoundingClientRect();
+                        const x = (event.clientX - rect.left) * (drawCanvas.width / rect.width);
+                        const y = (event.clientY - rect.top) * (drawCanvas.height / rect.height);
+
+                        draw(x, y);
+
+                    });
+
+                    drawCanvas.addEventListener("mousemove", function(event) {
+                        if (isDrawing) {
+                        
+                        const rect = drawCanvas.getBoundingClientRect();
+                        const x = (event.clientX - rect.left) * (drawCanvas.width / rect.width);
+                        const y = (event.clientY - rect.top) * (drawCanvas.height / rect.height);
+
+                        draw(x, y);
+                        }
+                    });
+
+                    drawCanvas.addEventListener("mouseup", function() {
+                        isDrawing = false;
+                    });
+
+                    drawCanvas.addEventListener("mouseleave", function() {
+                        isDrawing = false;
+                    });
+
+                    function draw(x, y) {
+                        drawctx.fillStyle = "black";
+                        drawctx.fillRect(x, y, 5, 5);
+                    }
+                </script>
+
             </div>
 
         </section>
