@@ -755,10 +755,21 @@
 
         <h1>CSS Module</h1>
 
-        <section style="border: 2px solid red; padding: 30px">
+        <section style="border: 2px solid blue; padding: 30px">
 
             <div>
-                <h1 id="lesson14">Lesson 15 - CSS Syntax</h1>
+                <h1 id="lesson14">Lesson 15 - CSS Comments</h1>
+                <p>CSS Comments can be added to keep the code organised and easy to understand.</p>
+                <p>Sections of code can also be "commented out" like so:</p>
+                <p><strong>/*</strong>........................................<strong>*/</strong></p>
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson 16 - CSS Syntax</h1>
                 <img src="./Files/CSS syntax.png" style="width: 300px;">
                 <p>The CSS syntax comprises of:</p>
                     <or>
@@ -769,44 +780,267 @@
 
         </section>
 
+        <section style="border: 2px solid blue; padding: 30px">
 
+            <div>
+                <h1 id="lesson14">Lesson 17 - Selectors</h1>
 
-        <h3>Structure</h3>
-        <ul>
-            <li>Comments</li>
-            <li>CSS Syntax</li>
-            <li>Selectors</li>
-            <li>Combinators</li>
-            <li>Pseudo-Classes</li>
-            <li>Height, Width, Max-Width</li>
-            <li>Margins</li>
-            <li>Padding</li>
-            <li>Display</li>
-            <li>Layout, Float & Clear</li>
-            <li>Position</li>
-            <li>Lists</li>
-            <li>Links</li>
-            <li>Icons</li>
-        </ul>
+                <h3 style="text-decoration: underline">Simple selectors</h3>
 
+                <table style="width: 100%; border: 2px solid blue; border-collapse: collapse;">
 
-        <h3>Styling</h3>
-        <ul>
-            <li>Backgrounds</li>
-            <li>Borders</li>
-            <li>Colours</li>
-            <li>Text</li>
-            <li>Fonts</li>
-            <li>Z-Index</li>
-            <li>Overflow</li>
-        </ul>
+                    <tr style="text-align: left;">
+                        <th style="border-bottom: 2px solid blue; border-right: 2px solid blue; background-color: black; color: white; padding: 10px; width: 25%;">Selector</th>
+                        <th style="border-bottom: 2px solid blue; border-right: 2px solid blue; background-color: black; color: white; padding: 10px; width: 25%;">Example</th>
+                        <th style="border-bottom: 2px solid blue; background-color: black; color: white; padding: 10px; width: 40%;">Description</th>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">#id</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">#firstname</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects the element with id="firstname".</td>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">.class</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">.intro</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects all elements with class="intro"</td>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">element.class</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">p.intro</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects only &lt;<p>&gt; elements with class="intro"</td>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">*</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">*</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects all elements</td>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">element</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">p</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">selects all &lt;<p>&gt; elements</td>
+                    </tr>
 
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">element, element, ...</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">div, p</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects all &lt;<div>&gt; elements and all &lt;<p>&gt; elements</td>
+                    </tr>
 
+                </table>
+
+                <h3 style="text-decoration: underline">Combinator selectors</h3>
+
+                <table style="width: 100%; border: 2px solid blue; border-collapse: collapse;">
+
+                    <tr style="text-align: left;">
+                        <th style="border-bottom: 2px solid blue; border-right: 2px solid blue; background-color: black; color: white; padding: 10px; width: 25%;">Selector</th>
+                        <th style="border-bottom: 2px solid blue; border-right: 2px solid blue; background-color: black; color: white; padding: 10px; width: 25%;">Example</th>
+                        <th style="border-bottom: 2px solid blue; background-color: black; color: white; padding: 10px; width: 40%;">Description</th>
+                    </tr>
+
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">Descendant combinator</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">div h1</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Separates parent from it's descendant, A B</td>
+                    </tr>
+
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">Child combinator</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">div > p</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects only the immediate children of the element, A > B</td>
+                    </tr>
+
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">Adjacent sibling combinator</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">div + p</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects elements that follow each other and have the same parent, A + B</td>
+                    </tr>
+
+                    <tr style="text-align: left;">
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px; font-weight: bold; text-decoration: underline;">General adjacent sibling combinator</td>
+                        <td style="border-bottom: 1px solid grey; border-right: 2px solid blue; padding: 10px;">div ~ p</td>
+                        <td style="border-bottom: 1px solid grey; padding: 10px;">Selects elements that share the same parent without considering whether they're adjacent, A ~ B</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson 18 - Pseudo-classes</h1>
+            
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson 19 - Height, Width, Max-Width</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Margin</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Padding</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Display</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Layout, Flow & Clear</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Position</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Lists</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Links</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Icons</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Backgrounds</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Borders</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Colours</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Text</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Fonts</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Z-Index</h1>
+
+                
+            </div>
+
+        </section>
+
+        <section style="border: 2px solid blue; padding: 30px">
+
+            <div>
+                <h1 id="lesson14">Lesson __ - Overflow</h1>
+
+                
+            </div>
+
+        </section>
 
 
 
