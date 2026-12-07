@@ -877,25 +877,27 @@
 
             <div>
                 <h1 id="lesson18">Lesson 18 - Pseudo-classes</h1>
+                <p>Pseudo-classes are ___________.</p>
                 <p>I've used my external CSS stylesheet to create the following pseudo-classes:</p>
             </div>
 
-            <div class="pseudo-classes">
-                <ul>
-                    <li><a><strong>:hover</strong></a> (e.g., a:hover)</li>
-                    <li><a>:active</a></li>
-                    <li><a>:focus</a></li>
-                    <li><a>:checked</a></li>
-                    <li><a>:disabled</a></li>
-                    <li><a>:link</a></li>
-                    <li><a>:visited</a></li>
-                    <li><a>:target</a></li>
-                    <li><a>:not()</a></li>
-                    <li><a>:has()</a></li>
-                    <li><a>:nth-child()</a></li>
-                    <li><a>:first-child</a></li>
-                    <li><a><strong>:last-child</strong></a> (e.g., this being the last child of the ul element, is highlighted green.</li>
-                </ul>
+            <h3 style="text-decoration: underline">Anchor Pseudo-classes</h3>
+
+            <ul class="pseudo-classes1">
+                <li><a href="#lesson18" class="link1">Hover</a> - Changes state when moused over</li>
+                <li><a href="#lesson18" class="link2">Link</a> - Styled when unvisited</li>
+                <li><a href="#lesson18" class="link3">Visited</a> - Changes state of visited links</li>
+                <li><a href="#lesson18" class="link4">Active</a> - Changes state by activation</li>
+            </ul>
+
+            <h3 style="text-decoration: underline">Pseudo-Elements</h3>
+
+            <div id="pseudo-elements">
+
+                <div><strong>First-Child</strong> - Here I've added a hover effect to this pseudo-element using<br><strong>#pseudo-elements div:FIRST-child:hover</strong>.</div>
+                <br>
+                <div><strong>Last-Child</strong> - Here I've added a hover effect to this pseudo-element using<br><strong>#pseudo-elements div:LAST-child:hover</strong>.</div>
+
             </div>
 
         </section>

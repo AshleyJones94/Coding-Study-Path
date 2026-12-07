@@ -1,14 +1,42 @@
+/* Lesson 7 - CSS Types & Application (external css) */
+
 .green-p {
     color: green;
     font-size: 16px;
     font-weight: bold;
 }
 
-a:hover {
+/* Lesson 18 - Pseudo-classes - Anchor pseudo-classes */
+
+.link1:hover {
     background-color: red;
+    color: white;
+    border: 1px solid black;
     cursor: pointer;
 }
 
-.pseudo-classes li:last-child {
+.pseudo-classes1:link {
+    color: lightblue;
+}
+
+.link3:visited {
     color: green;
+    font-weight: bolder;
+}
+
+.link4:active {
+    background-color: red;
+    color: white;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+#pseudo-elements div:first-child:hover {
+    background-color: black;
+    color: white;
+}
+
+#pseudo-elements div:last-child:hover {
+    background-color: blue;
+    color: white;
 }
