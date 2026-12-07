@@ -40,3 +40,29 @@
     background-color: blue;
     color: white;
 }
+
+/* Lesson 19 - Height, Width, Max-Width */
+
+.height-block {
+    background-color: orange;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    height: 200px;
+    width: 100%;
+    box-sizing: border-box;
+    max-height: ;
+    max-width: ;
+}
+
+.width-block {
+    background-color: green;
+    color: white;
+    border-radius: 0px;
+    padding: 20px;
+    height: 100px;
+    width: 400px;
+    box-sizing: border-box;
+    max-height: ;
+    max-width: ;
+}
