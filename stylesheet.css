@@ -66,3 +66,33 @@
     max-height: ;
     max-width: ;
 }
+
+/* Lesson 28 - Links */
+
+#link-state a, #visited-state a, #hover-state a, #active-state a {
+    text-decoration: none;
+    font-weight: 900;
+    color: white;
+}
+
+#link-state a:link, #visited-state a:link, #hover-state a:link, #active-state a:link {
+    border-radius: 5px;
+    padding: 2%;
+    background-color: red;
+    color: white;
+}
+
+#visited-state a:visited {
+    color: blue;
+}
+
+#hover-state a:hover {
+    background-color: black;
+    cursor: pointer;
+}
+
+#active-state a:active {
+    background-color: green;
+    color: red;
+    cursor: pointer;
+}
