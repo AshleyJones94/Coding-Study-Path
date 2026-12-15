@@ -4,6 +4,11 @@ p {
     font-weight: 400;
 }
 
+@font-face {
+    font-family: Ga_Maamli;
+    src: url(/Files/GaMaamli-Regular.ttf);
+}
+
 /* Lesson 7 - CSS Types & Application (external css) */
 
 .green-p {
@@ -143,4 +148,10 @@ p {
     padding: 30px;
     background-color: black;
     opacity: 0.85;
+}
+
+/* Lesson34 - Fonts */
+
+#Embed {
+    font-family: "Ga Maamli", sans-serif;
 }
