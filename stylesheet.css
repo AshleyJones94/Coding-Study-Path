@@ -63,8 +63,26 @@
     height: 100px;
     width: 400px;
     box-sizing: border-box;
-    max-height: ;
-    max-width: ;
+}
+
+.max-height-block {
+    background-color: orange;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    max-height: 50%;
+    max-width: 100%;
+}
+
+.max-width-block {
+    background-color: green;
+    color: white;
+    border-radius: 0px;
+    padding: 20px;
+    box-sizing: border-box;
+    max-height: 100px;
+    max-width: 50%;
 }
 
 /* Lesson 28 - Links */
