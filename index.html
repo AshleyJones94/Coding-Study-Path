@@ -1462,12 +1462,35 @@
 
         </section>
 
-        <section style="border: 2px solid blue; padding: 30px; background-color: blue; color: white;">
+        <section style="border: 2px solid blue; background-color: blue; color: white;">
 
-            <div>
+            <div style="padding: 30px">
                 <h1 id="lesson30">Lesson 30 - Backgrounds</h1>
+                <h3>Background Color</h3>
                 <p>1. I've applied a background colour property to this section using the following syntax:<br>
                 <strong>&lt;background-color: blue;&gt;</strong></p>
+            </div>
+
+            <div class="background-img">
+                <h3>Background Image</h3>
+                <p>2. Below, i've added external CSS background image property with the following syntax:
+                <ul>
+                    <li><strong>Width: 100%</strong> - </li>
+                    <li><strong>Height: 500px</strong> - </li>
+                    <li><strong>Margin: 0;</strong> - </li>
+                    <li><strong>Padding: 0;</strong> - </li>
+                    <li><strong>Background-image url("/Files/starship_hero_d.jpg")</strong> - Adds the background image.</li>
+                    <li><strong>background-position: top;</strong> - Starts the image at the top of the container.</li>
+                    <li><strong>background-size: cover;</strong> - Can use the following attributes:<br></li>
+                    <ul>
+                        <li>Auto - Automatically adjusts size</li>
+                        <li>Cover - Stretches image to fill container</li>
+                        <li>Contain - Ensures it doesn't stretch and stays to original ratio.</li>
+                        <li>50% - Stretches the image to fill just 50% of the width of the page.</li>
+                    </ul>
+                    <li><strong>background-repeat: no-repeat;</strong> - Ensures the image doesn't repeat itself to fill the page width.</li>
+                    <li><strong>background-attachment: fixed;</strong> - Makes the image scrollable or not scrollable.</li>
+                </ul>
             </div>
 
 
